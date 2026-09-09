@@ -1,11 +1,11 @@
-const E_NAME = document.getElementById('name');
+// const E_NAME = document.getElementById('name');
 
 ////////////////////
 // Email obfuscation
 //
-const ADDR = 'aderonkeoadejare',
-      DOMAIN = 'gmail.com';
-document.getElementById('email').href = 'mailto' + ':' + ADDR + '@' + DOMAIN;
+// const ADDR = 'aderonkeoadejare',
+//       DOMAIN = 'gmail.com';
+// document.getElementById('email').href = 'mailto' + ':' + ADDR + '@' + DOMAIN;
 
   // Show a specific page
   function showPage(pageName) {
@@ -45,7 +45,7 @@ document.getElementById('email').href = 'mailto' + ':' + ADDR + '@' + DOMAIN;
   // Handle browser back/forward buttons and direct hash URLs
   function handleHashChange() {
     const hash = window.location.hash.slice(1) || 'home';
-    console.log('Hash changed to:', hash); // ADD THIS LINE
+    console.log('Hash changed to:', hash); // show what page it is on
     showPage(hash);
   }
 
@@ -63,22 +63,22 @@ document.getElementById('email').href = 'mailto' + ':' + ADDR + '@' + DOMAIN;
     }
   }
 
-  document.addEventListener('DOMContentLoaded', function() {
-    const navLinks = document.querySelectorAll('.nav-links a, .mobile-menu a');
-    console.log('Found links:', navLinks.length);
+  // document.addEventListener('DOMContentLoaded', function() {
+  //   const navLinks = document.querySelectorAll('.nav-links a, .mobile-menu a');
+  //   console.log('Found links:', navLinks.length);
     
-    navLinks.forEach(link => {
-      link.addEventListener('click', function(e) {
-        e.preventDefault();
-        console.log('Link clicked! Page:', this.dataset.page); // ADD THIS
-        const page = this.dataset.page;
-        if (page) {
-          console.log('Calling navigateTo with:', page); // ADD THIS
-          navigateTo(page);
-        }
-      });
-    });
+  //   navLinks.forEach(link => {
+  //     link.addEventListener('click', function(e) {
+  //       e.preventDefault();
+  //       console.log('Link clicked! Page:', this.dataset.page); // ADD THIS
+  //       const page = this.dataset.page;
+  //       if (page) {
+  //         console.log('Calling navigateTo with:', page); // ADD THIS
+  //         navigateTo(page);
+  //       }
+  //     });
+  //   });
   
-    window.addEventListener('hashchange', handleHashChange);
-    handleHashChange();
-  });
+  //   window.addEventListener('hashchange', handleHashChange);
+  //   handleHashChange();
+  // });
